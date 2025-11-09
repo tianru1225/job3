@@ -1,0 +1,584 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>校园打击乐社团 2025 年招新</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: "微软雅黑", "Microsoft YaHei", Arial, sans-serif;
+            line-height: 1.8;
+            color: #333;
+            margin: 0 auto;
+            padding: 0 20px;
+            max-width: 1200px;
+            background-color: #fff;
+        }
+        h1, h2, h3 {
+            margin: 30px 0;
+            font-weight: 600;
+        }
+        h1 {
+            color: #2c3e50;
+            font-size: 2.2em;
+            text-align: center;
+            border-bottom: 2px solid #3498db;
+            padding-bottom: 12px;
+            margin-top: 40px;
+        }
+        h2 {
+            color: #273c75;
+            font-size: 1.7em;
+            text-align: left;
+            border-left: 5px solid #e74c3c;
+            padding-left: 15px;
+            margin-top: 50px;
+        }
+        h3 {
+            color: #2c3e50;
+            font-size: 1.3em;
+            text-align: left;
+            margin-top: 25px;
+            margin-bottom: 15px;
+        }
+        .nav {
+            text-align: center;
+            margin: 25px 0;
+            background-color: #f8f9fa;
+            padding: 18px;
+            border-radius: 8px;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+        }
+        .nav a {
+            margin: 0 20px;
+            text-decoration: none;
+            color: #3498db;
+            font-weight: 600;
+            font-size: 1.1em;
+            transition: all 0.3s ease;
+        }
+        .nav a:hover {
+            color: #e74c3c;
+            text-decoration: underline;
+        }
+        p {
+            margin: 15px 0;
+            text-align: justify;
+            font-size: 1em;
+            line-height: 2;
+        }
+        table {
+            margin: 30px auto;
+            border-collapse: collapse;
+            width: 90%;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+        th, td {
+            padding: 15px;
+            text-align: center;
+            border: 1px solid #ddd;
+        }
+        th {
+            background-color: #3498db;
+            color: #fff;
+            font-weight: 600;
+            font-size: 1.05em;
+        }
+        tr:nth-child(even) {
+            background-color: #f8f9fa;
+        }
+        img {
+            display: block;
+            margin: 40px auto;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+            transition: transform 0.3s ease;
+            max-width: 100%;
+            height: auto;
+            cursor: pointer;
+        }
+        img:hover {
+            transform: scale(1.03);
+        }
+        .media-container {
+            text-align: center;
+            margin: 40px 0;
+        }
+        embed {
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+        .back-to-top {
+            display: inline-block;
+            padding: 10px 25px;
+            background-color: #3498db;
+            color: white;
+            text-decoration: none;
+            border-radius: 4px;
+            margin: 20px 0;
+            transition: background-color 0.3s ease;
+            font-size: 1em;
+            float: right;
+        }
+        .back-to-top:hover {
+            background-color: #2980b9;
+        }
+        form table {
+            width: 95%;
+            max-width: 900px;
+        }
+        form td {
+            text-align: left;
+            padding: 15px;
+        }
+        form td:first-child {
+            width: 20%;
+            font-weight: 500;
+        }
+        form input[type="text"],
+        form input[type="email"],
+        form textarea,
+        form select {
+            padding: 12px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            width: 100%;
+            font-family: inherit;
+            font-size: 1em;
+        }
+        form textarea {
+            resize: vertical;
+            min-height: 150px;
+            padding: 12px;
+        }
+        form input[type="radio"],
+        form input[type="checkbox"] {
+            margin-right: 10px;
+            vertical-align: middle;
+            transform: scale(1.2);
+        }
+        form .radio-group,
+        form .checkbox-group {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            align-items: center;
+            margin: 10px 0;
+        }
+        form input[type="submit"],
+        form input[type="reset"] {
+            padding: 15px 35px;
+            margin: 0 20px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 1.1em;
+            transition: background-color 0.3s ease;
+        }
+        form input[type="submit"] {
+            background-color: #2ecc71;
+            color: white;
+        }
+        form input[type="reset"] {
+            background-color: #95a5a6;
+            color: white;
+        }
+        form input[type="submit"]:hover {
+            background-color: #27ae60;
+        }
+        form input[type="reset"]:hover {
+            background-color: #7f8c8d;
+        }
+        .footer {
+            margin: 80px 0 30px;
+            padding: 25px;
+            color: #777;
+            font-size: 0.9em;
+            text-align: center;
+            border-top: 1px solid #eee;
+            clear: both;
+        }
+        .audio-btn {
+            position: fixed;
+            top: 20px;
+            left: 20px;
+            background-color: #3498db;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 1em;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+            z-index: 999;
+        }
+        .audio-btn:hover {
+            background-color: #2980b9;
+        }
+        .placeholder-tip {
+            color: #999;
+            font-size: 0.9em;
+            margin-top: 5px;
+            display: block;
+            text-align: center;
+        }
+        /* 音频隐藏，通过按钮控制 */
+        #bg-music {
+            display: none;
+        }
+    </style>
+</head>
+
+<body>
+<!-- 顶部锚点 -->
+<a name="top"></a>
+
+<!-- 背景音乐（隐藏，通过左上角按钮控制播放） -->
+<audio id="bg-music" src="03.mp3" loop preload="auto">
+    您的浏览器不支持 audio 标签，请升级浏览器。
+</audio>
+
+<!-- 左上角音乐播放按钮 -->
+<button class="audio-btn" onclick="document.getElementById('bg-music').play()">
+    播放背景音乐
+</button>
+
+<!-- 标题 -->
+<h1>校园打击乐社团 2025 年招新</h1>
+
+<!-- 导航条（五对链接，跳转至对应模块） -->
+<p class="nav">
+    <a href="#intro">社团简介</a> |
+    <a href="#activities">活动安排</a> |
+    <a href="#show">风采展示</a> |
+    <a href="#stories">社员故事</a> |
+    <a href="#signup">在线报名</a>
+</p>
+
+<hr style="border: none; border-top: 1px solid #eee; margin: 30px 0;">
+
+<!-- 一、社团简介（1000字以上） -->
+<a name="intro"></a>
+<h2>一、打击乐社团简介</h2>
+
+<p>
+    校园打击乐社团成立于 2017 年，是学校极具特色和影响力的文艺类学生社团之一，自成立以来始终以“传播节奏文化，点燃青春激情”为宗旨，致力于为热爱打击乐的同学打造专业、多元、包容的交流与展示平台。社团凭借丰富的活动形式、专业的指导团队和浓厚的艺术氛围，多次荣获学校“优秀学生社团”称号，成为校园文化建设中不可或缺的重要力量。
+</p>
+<p>
+    打击乐作为最古老的音乐形式之一，蕴含着无穷的魅力与活力。社团以架子鼓、非洲鼓、邦戈鼓、木箱鼓、 Cajon 等多种打击乐器为核心，兼顾传统与现代、专业与趣味，为不同基础的同学提供全方位的学习与体验机会。无论你是毫无基础的“节奏小白”，对打击乐充满好奇与向往；还是有一定演奏经验，希望进一步提升技巧、结交同好；亦或是擅长音乐创作，想探索节奏与旋律的无限可能，都能在打击乐社团找到属于自己的位置。
+</p>
+<p>
+    社团拥有完善的教学体系和硬件设施，活动地点固定在学生活动中心 203 音乐教室，室内配备专业架子鼓两套、非洲鼓八只、木箱鼓四只及各类辅助打击乐器，能够充分满足日常训练、排练和小型演出需求。教学团队由经验丰富的高年级学长学姐组成，部分核心成员曾参与省级、市级打击乐比赛并获奖，他们将以“一对一帮带”的模式，从节奏识谱、基础击打姿势、力度控制等基本功教起，逐步过渡到曲目练习、合奏配合、舞台表现等进阶内容，帮助每位成员稳步提升专业水平。
+</p>
+<p>
+    除了系统的教学指导，社团还注重实践与交流。每周固定开展两次常规训练(周三、周五晚 19:00-21:30)  此外还会定期组织节奏 jam 、乐器知识讲座、专业鼓手分享会等特色活动，让成员在实践中巩固技能、拓宽视野。同时，社团积极参与校园各类文艺活动，如迎新晚会、校园文化节、毕业季汇演等，为成员提供丰富的舞台展示机会，让大家在万众瞩目下感受打击乐的魅力，收获自信与成长。
+</p>
+<p>
+    打击乐社团不仅是一个音乐兴趣团体，更是一个温暖的大家庭。在这里，成员们因节奏结缘，因热爱相聚，一起在音乐教室挥洒汗水，一起为了一场演出反复打磨细节，一起带着乐器走进校园的各个角落即兴演奏，一起分享生活中的喜怒哀乐。社团定期组织团建活动，如户外野餐、音乐露营、乐器交流市集等，让大家在紧张的学习之余放松身心，收获珍贵的友谊。许多毕业的学长学姐表示，在打击乐社团的经历是大学生活中最宝贵的回忆之一，这里学到的不仅是乐器技巧，更是坚持与协作的精神，这些品质将受益终身。
+</p>
+<p>
+    2025 年春季学期，打击乐社团将以全新的面貌迎接新成员的加入。我们将优化教学方案，新增“节奏创作工坊”“校园街头演出”等特色活动，邀请专业打击乐老师开展线下指导，为大家提供更优质的资源与平台。无论你是否有音乐基础，无论你喜欢哪种风格的节奏，只要你对打击乐充满热情，愿意付出时间与努力，打击乐社团都将为你敞开大门，让我们一起用鼓点敲击青春，用节奏书写精彩！
+</p>
+
+<a href="#top" class="back-to-top">返回顶部</a>
+<div style="clear: both;"></div>
+
+<hr style="border: none; border-top: 1px solid #eee; margin: 50px 0;">
+
+<!-- 二、活动安排（跨行列表格） -->
+<a name="activities"></a>
+<h2>二、本学期主要活动安排</h2>
+
+<p>
+    为让新老成员清晰了解社团本学期的核心活动，我们精心策划了一系列兼具趣味性、专业性和实践性的活动内容。以下是 2025 年春季学期主要活动安排，具体时间可能根据学校统一部署略有调整，详细通知将通过社团 QQ 群发布，请大家及时关注。所有活动均免费向社员开放，部分大型活动将面向全校师生展示，为大家提供更多交流与展示的机会。
+</p>
+
+<table>
+    <tr>
+        <!-- 跨4列表格标题 -->
+        <th colspan="4">打击乐社团 2025 年春季学期活动安排表</th>
+    </tr>
+    <tr>
+        <th>活动名称</th>
+        <th>活动时间</th>
+        <th>活动地点</th>
+        <th>活动内容与亮点</th>
+    </tr>
+    <tr>
+        <td>新成员见面会</td>
+        <td>3 月第 2 周 周五晚 19:30-21:00</td>
+        <td rowspan="2">学生活动中心 音乐教室 203</td>
+        <td>社团介绍、成员自我介绍、破冰游戏，发放社团手册，安排“一对一帮带”小组，让新成员快速融入集体。</td>
+    </tr>
+    <tr>
+        <td>打击乐基础教学公开课</td>
+        <td>3 月第 3 周 周六下午 14:00-16:30</td>
+        <td>讲解打击乐基本分类、节奏识谱方法、基础击打技巧，现场体验架子鼓、非洲鼓等乐器，为零基础成员奠定基础。</td>
+    </tr>
+    <tr>
+        <td rowspan="2">节奏技能提升训练营</td>
+        <td>4 月第 1-4 周 每周日上午 10:00-12:00</td>
+        <td>学生活动中心 音乐教室 203</td>
+        <td>分层次教学，基础组重点练习节奏稳定性和基本功，进阶组学习复杂节奏型和简单曲目合奏，邀请高年级优秀成员担任助教。</td>
+    </tr>
+    <tr>
+        <td>4 月第 4 周 周日下午 15:00-17:00</td>
+        <td>学校大礼堂排练厅</td>
+        <td>训练营成果展示，小组合奏表演，专业老师现场点评指导，针对性提出改进建议。</td>
+    </tr>
+    <tr>
+        <td>校园节奏狂欢节</td>
+        <td>5 月第 2 周 周日 14:00-18:00</td>
+        <td>学校中心广场</td>
+        <td>户外大型打击乐表演，社团成员分组展示架子鼓独奏、非洲鼓合奏、节奏串烧等节目，设置互动体验区，邀请现场师生参与打击乐演奏。</td>
+    </tr>
+    <tr>
+        <td>专业鼓手讲座暨交流会</td>
+        <td>5 月第 4 周 周五晚 19:00-21:00</td>
+        <td>学生活动中心 多功能厅</td>
+        <td>邀请本地知名打击乐手开展讲座，分享职业经历和演奏技巧，现场答疑解惑，与社团成员进行互动交流和技艺切磋。</td>
+    </tr>
+    <tr>
+        <td>期末打击乐专场演出</td>
+        <td>6 月第 2 周 周六晚 19:00-21:30</td>
+        <td>大学生活动中心 大礼堂</td>
+        <td>社团年度成果汇报演出，节目涵盖独奏、合奏、原创节奏表演等多种形式，邀请学校领导、师生及家长代表观看，为学期活动画上圆满句号。</td>
+    </tr>
+</table>
+
+<p>
+    除上述主要活动外，社团每周常规训练期间还会穿插小型即兴合奏、乐器配件选购指南、节奏创作分享等特色内容。同时，我们鼓励成员主动提出活动创意，社团将提供必要的支持和资源，让每位成员都能参与到活动策划中，共同丰富社团生活。
+</p>
+
+<a href="#top" class="back-to-top">返回顶部</a>
+<div style="clear: both;"></div>
+
+<hr style="border: none; border-top: 1px solid #eee; margin: 50px 0;">
+
+<!-- 三、风采展示（图片+超链接跳转） -->
+<a name="show"></a>
+<h2>三、打击乐社团风采展示</h2>
+
+<p>
+    打击乐社团始终坚持“以演促学、以展促练”，积极为成员提供各类展示平台，积累了丰富的演出经验和精彩瞬间。以下是上学期“校园节奏狂欢节”的现场照片，记录了社团成员们在舞台上挥洒激情、绽放光彩的时刻。点击图片可跳转至活动详情页面，查看更多精彩花絮和活动回顾。
+</p>
+
+<!-- 插入打击乐活动图片（点击跳转至 club_intro.html） -->
+<a href="club_intro.html" target="_self" title="查看活动详情">
+    <img src="02.jpg" alt="打击乐社团校园节奏狂欢节现场照片" width="800" height="500">
+</a>
+
+
+<p>
+    照片中，社团成员们身着统一服装，精神饱满地投入表演。架子鼓手神情专注，鼓点强劲有力，带动全场节奏；非洲鼓小组配合默契，整齐的击打声营造出热烈的氛围；还有成员手持邦戈鼓、沙锤等辅助乐器，为表演增添丰富的层次感。台下观众热情高涨，跟着节奏鼓掌欢呼，现场气氛十分热烈。这样的场景在社团的各类活动中屡见不鲜，每一次表演都是成员们共同努力的成果，也是大家成长与进步的见证。
+</p>
+<p>
+    除了大型活动演出，社团成员在日常训练中也充满热情。音乐教室里，大家分组练习、互相指导，从基本功到复杂曲目，一步步攻克难关；校园的草坪上、湖边，时常能看到社团成员即兴演奏的身影，用节奏装点校园的角落，传递音乐的快乐。这些珍贵的瞬间不仅记录了大家对打击乐的热爱，更见证了彼此之间的友谊与协作。
+</p>
+
+<!-- 导入宣传视频（embed标签，mp4格式） -->
+<h3>社团宣传视频</h3>
+
+
+<div class="media-container">
+    <embed src="shipin.mp4" width="800" height="450" type="video/mp4">
+</div>
+
+<p>
+    以上宣传视频浓缩了社团的日常训练、活动演出和团建瞬间，展现了打击乐社团的活力与风采。
+</p>
+
+<a href="#top" class="back-to-top">返回顶部</a>
+<div style="clear: both;"></div>
+
+<hr style="border: none; border-top: 1px solid #eee; margin: 50px 0;">
+
+<!-- 四、社员故事（1000字以上） -->
+<a name="stories"></a>
+<h2>四、社员故事（节选）</h2>
+
+<h3>1. 从“节奏小白”到舞台主力，打击乐让我找到自信</h3>
+<p>
+    我是小张，一名来自计算机学院的大二学生。大一刚入学时，我是一个性格内向、甚至有些自卑的人，面对陌生的环境和人群，总是习惯性地躲在角落，不敢主动与人交流。一次偶然的机会，我在校园文化节上看到了打击乐社团的演出，架子鼓手强劲的鼓点、非洲鼓小组整齐的节奏，还有现场热烈的氛围，深深吸引了我。那一刻，我心里萌生了一个念头：我也想成为那样闪闪发光的人。
+</p>
+<p>
+    带着一丝忐忑，我报名加入了打击乐社团。加入之初，我完全是个“小白”  连最基本的节拍都分不清  甚至不知道架子鼓的各个部件叫什么。第一次参加训练时  我握着鼓棒  紧张得手心冒汗  连简单的“1-2-3-4”节拍都打不整齐  周围同学的目光让我恨不得找个地缝钻进去。就在我快要放弃的时候，我的帮带学长李明主动找到了我，他拍着我的肩膀说：“谁都是从新手过来的，我刚学的时候比你还笨拙，坚持下去就会有收获。”
+</p>
+<p>
+    在学长的鼓励和指导下，我开始了打击乐学习之路。每天晚上下课后，我都会去音乐教室练习一个小时，从握鼓棒的姿势、击打鼓面的力度开始，一点点打磨基本功。遇到手脚不协调的难题时，学长会把复杂的节奏拆分成一个个简单的小节，耐心地陪着我反复练习；社团的其他小伙伴也会主动帮我指出问题，分享他们的学习技巧。慢慢地，我找到了节奏的感觉，鼓点变得越来越稳定，也逐渐敢在大家面前展示自己的练习成果。
+</p>
+<p>
+    大一上学期期末，社团要举办小型汇报演出，学长推荐我加入架子鼓合奏节目。接到通知的那一刻，我既激动又紧张，激动的是终于有机会登上舞台，紧张的是担心自己表现不好拖大家后腿。为了不辜负大家的信任，我更加刻苦地训练，每天除了常规练习，还会额外花时间和队友磨合节奏。演出那天，当聚光灯打在我身上，我深吸一口气，跟着音乐的节奏挥动鼓棒。强劲的鼓点从我的手中发出，台下传来热烈的掌声，那一刻，我感受到了前所未有的自信和成就感。
+</p>
+<p>
+    如今，我已经成为社团的主力鼓手之一，不仅能够独立完成多首复杂曲目的演奏，还能带领新成员进行基础训练。打击乐不仅让我学会了一门乐器，更改变了我的性格。在社团的这段时间里，我结识了一群志同道合的朋友，变得越来越开朗、自信，敢于主动表达自己的想法，也敢于迎接各种挑战。我很庆幸当初鼓起勇气加入了打击乐社团，这里不仅是我学习乐器的地方，更是我成长和蜕变的舞台。
+</p>
+
+<h3>2. 用节奏治愈生活，打击乐成为我的“情绪出口”</h3>
+<p>
+    我是小周，一名临床医学专业的学生。医学专业的学习压力很大，每天要面对厚厚的教材、复杂的知识点和高强度的考试，长期的紧绷让我时常感到焦虑和疲惫，甚至一度对学习和生活失去了兴趣。直到我遇见了打击乐社团，一切都开始变得不一样。
+</p>
+<p>
+    大一暑假，我在学校的社团招新宣讲会上了解到打击乐社团。当时社团成员现场表演了一段非洲鼓合奏，简单而有力量的节奏仿佛有魔力一般，瞬间抚平了我内心的烦躁。我毫不犹豫地报了名，希望能通过打击乐缓解学习压力。
+</p>
+<p>
+    刚开始学习非洲鼓时，我并没有抱着很高的期望，只是想找一个放松的方式。但随着学习的深入，我发现打击乐真的有一种治愈人心的力量。当我把所有注意力集中在鼓点上，跟着节奏一次次击打鼓面时，所有的烦恼和压力仿佛都随着鼓声释放了出去，内心变得格外平静。每次训练结束后，我都感觉整个人焕然一新，能够以更饱满的状态投入到学习中。
+</p>
+<p>
+    社团的训练氛围也让我深深着迷。这里没有竞争的压力，没有成绩的排名，大家只是因为共同的热爱聚集在一起，互相鼓励、互相帮助。每次遇到学习上的难题感到沮丧时，我都会去音乐教室和社团的小伙伴们一起练鼓、聊天。他们会耐心地听我倾诉烦恼，用轻松幽默的话语开导我，让我感受到了温暖和支持。
+</p>
+<p>
+    大二下学期，我牵头组织了社团的“宿舍节奏挑战”活动，鼓励大家用身边的物品（如桌子、书本、水杯等）作为“乐器”，创作简单的节奏作品并分享到社团群里。这个活动得到了大家的积极响应，很多成员都分享了自己的创意作品，不仅丰富了社团的线上活动，也让更多人感受到了打击乐的趣味性和包容性。通过组织这次活动，我不仅提升了自己的组织能力和沟通能力，还收获了满满的成就感。
+</p>
+<p>
+    现在，打击乐已经成为我生活中不可或缺的一部分。它不仅是我缓解压力的“情绪出口”，更是我治愈生活的良药。在打击乐的世界里，我找到了内心的平静和快乐，也学会了以更积极乐观的心态面对学习和生活中的挑战。我相信，这份对打击乐的热爱将会伴随我走过漫长的医学之路，成为我人生中最宝贵的财富。
+</p>
+
+<h3>3. 因鼓结缘，在社团收获一辈子的友谊</h3>
+<p>
+    我是小陈，一名即将毕业的 seniors 。回首四年的大学生活，最让我难忘的就是在打击乐社团的时光。在这里，我不仅学会了架子鼓演奏，更收获了一群志同道合、可以相伴一生的好朋友。
+</p>
+<p>
+    大一刚加入社团时，我和小李、小王被分在了同一个帮带小组。小李是一个性格开朗、热情似火的人，小王则沉稳内敛、心思细腻。我们三个虽然性格迥异，但因为对打击乐的热爱，很快就成了无话不谈的好朋友。每天晚上，我们都会一起去音乐教室练鼓，遇到问题一起讨论，有了进步一起分享。记得有一次，我们为了准备校园文化节的合奏节目，连续一个月每天排练到深夜。那段时间，我们一起吃泡面、一起熬夜改谱子、一起在音乐教室里互相打气，虽然辛苦，但却充满了快乐。
+</p>
+<p>
+    除了训练和演出，我们还会一起参加社团的团建活动。春天，我们带着非洲鼓去郊外野餐，在草地上即兴演奏，享受大自然的美好；夏天，我们在校园的湖边举办“月光音乐会”，用鼓点陪伴彼此度过一个个浪漫的夜晚；秋天，我们一起去采摘园体验丰收的喜悦，用节奏记录下难忘的瞬间；冬天，我们在暖气充足的音乐教室里煮火锅，分享一年来的收获和成长。这些珍贵的回忆，成为了我们大学生活中最温暖的底色。
+</p>
+<p>
+    随着时间的推移，我们三个的演奏水平都有了很大的提升，成为了社团的核心成员。我们一起带领新成员训练，一起策划社团的活动，一起为社团的发展出谋划策。在这个过程中，我们不仅加深了彼此的友谊，还培养了默契和协作精神。记得有一次，我们在期末专场演出中遇到了突发状况，架子鼓的一个鼓槌突然断裂，但我们凭借着多年的默契，临场调整节奏，顺利完成了表演，赢得了全场观众的掌声。
+</p>
+<p>
+    现在，我们即将毕业，分别奔赴不同的城市开启人生的新篇章。虽然未来我们可能会相隔千里，但我们都约定，每年都会抽出时间聚在一起，再打一次鼓，再聊一次那些在社团的难忘时光。打击乐社团就像一个温暖的大家庭，让我们这些来自五湖四海的年轻人因鼓结缘，收获了一辈子的友谊。我相信，这份友谊将会像打击乐的节奏一样，永远充满力量和活力，陪伴我们走过人生的每一个阶段。
+</p>
+
+<p>
+    打击乐社团的故事还在继续  每一位成员都在这里书写着属于自己的精彩。无论你是谁  无论你来自哪里  只要你热爱节奏、向往音乐  打击乐社团都将为你提供一个展示自我、收获成长、结交挚友的平台。2025 年春季学期，我们期待你的加入，与我们一起用鼓点敲击青春，用节奏传递快乐！
+</p>
+
+<a href="#top" class="back-to-top">返回顶部</a>
+<div style="clear: both;"></div>
+
+<hr style="border: none; border-top: 1px solid #eee; margin: 50px 0;">
+
+<!-- 五、在线报名表（10项表单元素，含table布局） -->
+<a name="signup"></a>
+<h2>五、打击乐社团在线报名表</h2>
+
+<p>
+    如果你对打击乐社团充满兴趣，渴望加入我们的大家庭，欢迎填写以下报名表。请务必保证所填信息真实、准确、完整，以便我们及时与你取得联系。提交表单后，社团将在 3 个工作日内通过电话或短信通知你参加面谈或体验课（体验课无需基础，社团将提供专业乐器，无需自备）。如有疑问，可添加社团 QQ 群咨询：987654321。
+</p>
+
+<form action="javascript:alert('报名成功！我们将尽快与你联系~')" method="post">
+    <table>
+        <tr>
+            <td>姓名：</td>
+            <td>
+                <input type="text" name="username" required placeholder="请输入你的真实姓名">
+            </td>
+        </tr>
+        <tr>
+            <td>性别：</td>
+            <td>
+                <div class="radio-group">
+                    <label><input type="radio" name="gender" value="男" checked> 男</label>
+                    <label><input type="radio" name="gender" value="女"> 女</label>
+                </div>
+            </td>
+        </tr>
+        <tr>
+            <td>出生日期：</td>
+            <td>
+                <input type = "date" name = "birthday" required style = "width:300px;">
+            </td>
+        </tr>
+        <tr>
+            <td>联系方式：</td>
+            <td>
+                手机：<input type="text" name="phone" required placeholder="请输入你的手机号码" style="width: 220px; display: inline-block; margin-right: 25px; margin-bottom: 15px;"><br>
+                邮箱：<input type = "email" name = "email" required placeholder = "请输入你的常用邮箱">
+            </td>
+        </tr>
+        <tr>
+            <td>是否有打击乐基础：</td>
+            <td>
+                <div class="radio-group">
+                    <label><input type="radio" name="base" value="无基础" checked> 无基础</label>
+                    <label><input type="radio" name="base" value="会简单节奏演奏"> 会简单节奏演奏</label>
+                    <label><input type="radio" name="base" value="熟练掌握一种打击乐"> 熟练掌握一种打击乐</label>
+                </div>
+            </td>
+        </tr>
+        <tr>
+            <td>兴趣方向（可多选）：</td>
+            <td>
+                <div class="checkbox-group">
+                    <label><input type="checkbox" name="hobby" value="架子鼓"> 架子鼓</label>
+                    <label><input type="checkbox" name="hobby" value="非洲鼓"> 非洲鼓</label>
+                    <label><input type="checkbox" name="hobby" value="木箱鼓"> 木箱鼓</label>
+                    <label><input type="checkbox" name="hobby" value="节奏合奏"> 节奏合奏</label>
+                    <label><input type="checkbox" name="hobby" value="舞台演出"> 舞台演出</label>
+                    <label><input type="checkbox" name="hobby" value="节奏创作"> 节奏创作</label>
+                </div>
+            </td>
+        </tr>
+        <tr>
+            <td>年级：</td>
+            <td>
+                <select name="grade" required>
+                    <option value="" disabled>请选择你的年级</option>
+                    <option value="大一">大一</option>
+                    <option value="大二">大二</option>
+                    <option value="大三">大三</option>
+                    <option value="大四">大四</option>
+                    <option value="研究生">研究生</option>
+                </select>
+            </td>
+        </tr>
+        <tr>
+            <td>自我介绍：</td>
+            <td>
+                <textarea name="intro" required placeholder="请简单介绍自己、以及加入打击乐社团的理由……">
+请简单介绍自己、以及加入打击乐社团的理由……
+                </textarea>
+            </td>
+        </tr>
+        <tr>
+            <td>是否服从活动安排：</td>
+            <td>
+                <div class="radio-group">
+                    <label><input type="radio" name="obey" value="是" checked> 是</label>
+                    <label><input type="radio" name="obey" value="否"> 否</label>
+                </div>
+            </td>
+        </tr>
+        <tr>
+            <td></td>
+            <td style="text-align: center;">
+                <input type="submit" value="提交报名">
+                <input type="reset" value="重置表单">
+            </td>
+        </tr>
+    </table>
+</form>
+
+<p>
+    温馨提示 1. 提交表单后，可通过社团 QQ 群查询报名进度 2. 若填写信息有误 可重新提交表单 以最新提交的信息为准 3. 社团将对报名信息严格保密，仅用于招新相关工作。
+</p>
+
+<a href="#top" class="back-to-top">返回顶部</a>
+<div style="clear: both;"></div>
+
+<!-- 底部信息 -->
+<div class="footer">
+    <p>校园打击乐社团 · 2025 年招新网页</p>
+    <p>联系我们 QQ群 987654321 | 邮箱 dajiyueshe@school.edu</p>
+    <p>© 2025 校园打击乐社团 版权所有</p>
+</div>
+
+</body>
+</html>
